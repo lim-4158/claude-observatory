@@ -1,0 +1,12 @@
+{
+  "name": "claude-observatory",
+  "version": "0.1.0",
+  "description": "Observability dashboard for Claude Code — tracks tool usage, agent hierarchy, and session timelines via hooks + a local web UI.",
+  "author": {
+    "name": "Kevin Lim",
+    "url": "https://github.com/lim-4158"
+  },
+  "repository": "https://github.com/lim-4158/claude-observatory",
+  "license": "MIT",
+  "keywords": ["observability", "dashboard", "hooks", "tools", "agents"]
+}
